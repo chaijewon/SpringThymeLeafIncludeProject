@@ -64,6 +64,30 @@ public class MainController {
 	   model.addAttribute("endPage", pages[3]);
 	   
 	   model.addAttribute("main_html", "main/home");
+	   /*
+	    *   디렉티브 (th:)
+	    *     1. 데이터 출력 => <div th:text="${EL}"></div>
+	    *                    <div>[[${}]]</div>
+	    *                    
+	    *                    <div th:utext="${EL}"></div>
+	    *                     => HTML 포함 
+	    *     2. 속성 처리 => <input type=text th:value="${vo.name}">
+	    *                                    --------
+	    *                                    th:class
+	    *                                    th:href
+	    *                                    th:src
+	    *     3. 제어문 => th:each => for 
+	    *                 th:if => 반대 th:unless 
+	    *                th:switch 
+	    *                th:case
+	    *  객체 
+	    *    1. #numbers => Math => sequence 
+	    *    2. #strings => String메소드 
+	    *  형식 
+	    *    ${} : EL 
+	    *    @() : link 
+	    *     
+	    */
 	   return "main/main";
    }
 }
